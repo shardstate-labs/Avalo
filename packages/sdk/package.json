@@ -1,0 +1,32 @@
+{
+  "name": "@cec/sdk",
+  "version": "0.0.1",
+  "type": "module",
+  "description": "TypeScript SDK for Cuotas en Cripto installment escrow",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test src/schedule.test.ts"
+  },
+  "peerDependencies": {
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.22.4",
+    "typescript": "^5.5.0",
+    "viem": "^2.21.0"
+  }
+}

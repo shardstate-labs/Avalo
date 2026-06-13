@@ -1,0 +1,16 @@
+{
+  "name": "cuotas-en-cripto",
+  "version": "0.0.1",
+  "private": true,
+  "description": "P2P crypto-collateralized installments — smart contracts, app, B2B API",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build:contracts": "npm run build -w @cec/contracts",
+    "test:contracts": "npm run test -w @cec/contracts"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

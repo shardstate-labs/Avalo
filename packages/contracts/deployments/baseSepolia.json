@@ -1,0 +1,11 @@
+{
+  "pool": "0x192A3cDb7Ee2307F40f29d89D4e3778F9713Abf3",
+  "network": "baseSepolia",
+  "chainId": 84532,
+  "deployer": "0x9C14b0E04C9D29810075f138cB81b64dB173f801",
+  "implementation": "0x14dfdd22B2dfB3Be5B7245506bfEf737fE5650b5",
+  "factory": "0x4bB96396dB5E11c101523A2D63d5050D1D4B77Ae",
+  "defaultFeeRecipient": "0x9C14b0E04C9D29810075f138cB81b64dB173f801",
+  "defaultFeeBps": 150,
+  "timestamp": "2026-06-11T14:29:17.141Z"
+}
